@@ -1,0 +1,20 @@
+﻿@model dynamic
+@{
+    ViewData["Title"] = "Профиль";
+}
+
+<div class="profile-container mt-5">
+    <div class="profile-card-custom">
+        <div class="profile-header">
+            <h4>Личный кабинет</h4>
+        </div>
+        <div class="profile-body">
+            <p><strong>Имя пользователя:</strong> @Model.User</p>
+            <p><strong>Email:</strong> @Model.Email</p>
+
+            <form asp-action="Logout" asp-controller="Profile" method="post">
+                <button type="submit" class="auth-btn login-btn">Выйти из аккаунта</button>
+            </form>
+        </div>
+    </div>
+</div>

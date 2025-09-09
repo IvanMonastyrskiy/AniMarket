@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.8.34525.116
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "AniMarket_app", "AniMarket_app.csproj", "{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AniMarket_app_test", "..\AniMarket_app_test\AniMarket_app_test.csproj", "{87143576-3A73-437E-89E5-30D05597DBF4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{87143576-3A73-437E-89E5-30D05597DBF4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{87143576-3A73-437E-89E5-30D05597DBF4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{87143576-3A73-437E-89E5-30D05597DBF4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{87143576-3A73-437E-89E5-30D05597DBF4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5379CA7A-F806-4267-A6F6-AAC741DBDC47}
+	EndGlobalSection
+EndGlobal

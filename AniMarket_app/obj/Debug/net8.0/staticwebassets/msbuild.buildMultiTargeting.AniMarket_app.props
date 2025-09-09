@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\AniMarket_app.props" />
+</Project>

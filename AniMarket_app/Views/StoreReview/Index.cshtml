@@ -1,0 +1,30 @@
+﻿@model List<AniMarket_app.Models.StoreReview>
+
+@{
+    ViewData["Title"] = "Отзывы";
+}
+<div class="page-container">
+    <h2>Отзывы о магазине</h2>
+
+    @if (User.Identity.IsAuthenticated)
+    {
+        <form asp-action="AddStoreReview" method="post">
+            <textarea name="reviewText" class="review-text" placeholder="Оставьте свой отзыв..." required></textarea>
+            <button type="submit" class="submit-button">Отправить</button>
+        </form>
+    }
+    else
+    {
+        <p>Только авторизованные пользователи могут оставлять отзывы.</p>
+    }
+
+    <hr />
+
+    @foreach (var review in Model)
+    {
+        <div class="review-item">
+            <strong>@review.Users?.Username</strong>
+            <p>@review.Text</p>
+        </div>
+    }
+</div>

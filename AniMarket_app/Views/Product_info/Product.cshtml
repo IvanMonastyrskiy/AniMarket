@@ -1,0 +1,111 @@
+﻿@model AniMarket_app.Models.Product
+
+@using System.Security.Claims
+@{
+    var role = User.Claims.FirstOrDefault(c => c.Type == ClaimTypes.Role)?.Value;
+}
+
+@section Scripts {
+    <script>
+        window.addEventListener('DOMContentLoaded', function () {
+            const showToast = '@TempData["ShowToast"]' === 'true';
+            if (showToast) {
+                const toast = document.createElement('div');
+                toast.textContent = 'Товар добавлен в корзину';
+                toast.style.position = 'fixed';
+                toast.style.bottom = '20px';
+                toast.style.right = '20px';
+                toast.style.padding = '12px 20px';
+                toast.style.backgroundColor = '#28a745';
+                toast.style.color = 'white';
+                toast.style.borderRadius = '8px';
+                toast.style.boxShadow = '0 2px 6px rgba(0,0,0,0.3)';
+                toast.style.zIndex = '9999';
+                toast.style.opacity = '1';
+                toast.style.transition = 'opacity 0.5s ease';
+
+                document.body.appendChild(toast);
+
+                setTimeout(() => {
+                    toast.style.opacity = '0';
+                    setTimeout(() => toast.remove(), 500);
+                }, 2000);
+            }
+        });
+    </script>
+}
+
+@if (role == "Админ")
+{
+    <div>
+        <a href="@Url.Action("EditForm", "Product_info", new { id = Model.Id })"
+           class="edit_button">
+            Редактировать
+        </a>
+    </div>
+}
+
+<div class="container mt-5">
+    <div class="row">
+        <div class="col-md-6">
+            <img src="@Model.ImageUrl" alt="@Model.Name" class="img-fluid rounded">
+        </div>
+        <div class="product-info-str col-md-6">
+            <h1 class="products-name">@Model.Name</h1>
+            <p class="products-description">@Model.Description</p>
+            <p class="products-price">₽@Model.Price.ToString("F2")</p>
+            <p class="products-card-text"><strong>Артикул:</strong> @Model.Articul</p>
+            <p class="products-card-text"><strong>В наличии:</strong> @Model.Stock шт.</p>
+
+
+            <form asp-controller="Product_info" asp-action="AddToCart" method="post">
+                <input type="hidden" name="id" value="@Model.Id" />
+                <button type="submit" class="btn products-btn-primary text-white">Добавить в корзину</button>
+            </form>
+            
+        </div>
+        
+    </div>
+
+    <div class="mt-5">
+        <h2 class="products-name">Отзывы</h2>
+        <form asp-controller="Product_info" asp-action="AddReview" method="post">
+            <input type="hidden" name="productId" value="@Model.Id" />
+            <div class="form-group">
+                <label for="reviewText" class="products-card-text">Ваш отзыв:</label>
+                <textarea class="form-control" id="reviewText" name="reviewText" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-outline-secondary mt-2">Отправить</button>
+        </form>
+
+
+        <div class="mt-4">
+            @foreach (var review in ViewBag.Reviews)
+            {
+                <div class="border-bottom mb-3 pb-2">
+                    <p class="products-card-text"><strong>@review.Users?.Username:</strong> @review.Text</p>
+                </div>
+            }
+
+        </div>
+    </div>
+
+    <div class="mt-5">
+        <h2 class="products-name">Похожие товары</h2>
+        <div class="row">
+            @foreach (var related in ViewBag.RelatedProducts)
+            {
+                <div class="col-md-3 mb-4">
+                    <div class="card h-100">
+                        <img src="@related.ImageUrl" class="card-img-top" alt="@related.Name">
+                        <div class="card-body">
+                            <h5 class="products-card-title">@related.Name</h5>
+                            <p class="products-price">₽@related.Price.ToString("F2")</p>                          
+                            <a asp-controller="Product_info" asp-action="Details" asp-route-id="@related.Id" class="btn btn-sm btn-outline-dark">Перейти</a>
+                        </div>
+                    </div>
+                </div>
+            }
+        </div>
+    </div>
+</div>

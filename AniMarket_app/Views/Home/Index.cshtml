@@ -1,0 +1,165 @@
+﻿@model IEnumerable<Product>
+@{
+    ViewData["Title"] = "Home Page";
+}
+@section Scripts {
+    <script>
+        window.addEventListener('DOMContentLoaded', function () {
+            const showToast = '@TempData["ShowToast"]' === 'true';
+            if (showToast) {
+                const toast = document.createElement('div');
+                toast.textContent = 'Товар добавлен в корзину';
+                toast.style.position = 'fixed';
+                toast.style.bottom = '20px';
+                toast.style.right = '20px';
+                toast.style.padding = '12px 20px';
+                toast.style.backgroundColor = '#28a745';
+                toast.style.color = 'white';
+                toast.style.borderRadius = '8px';
+                toast.style.boxShadow = '0 2px 6px rgba(0,0,0,0.3)';
+                toast.style.zIndex = '9999';
+                toast.style.opacity = '1';
+                toast.style.transition = 'opacity 0.5s ease';
+
+                document.body.appendChild(toast);
+
+                setTimeout(() => {
+                    toast.style.opacity = '0';
+                    setTimeout(() => toast.remove(), 500);
+                }, 2000);
+            }
+        });
+    </script>
+}
+
+
+<section class="image-text-section">
+    <img src="~/images/fish.png" alt="fish" class="content-fish">
+    <div class="text-content">
+        <h1>Интернет магазин<br>оригинальных аниме <br> фигурок</h1>
+    </div>
+</section>
+<div class="catalog-down">
+    <h2 onclick="scrollToCatalog()">К каталогу</h2>
+</div>
+
+<div class="gradient-rectangle">
+
+
+<div>
+    <h1 class="catalog-main">Каталог</h1>
+</div>
+    <form method="post" asp-action="Search" asp-controller="Home">
+        <section class="search-catalog">
+            <img src="~/images/panda.png" alt="Панда" class="panda_img">
+            <input type="text" name="s" class="input-search-catalog" placeholder="Поиск по каталогу">
+            <button class="search-button" type="submit">Найти</button>
+        </section>
+    </form>
+
+@* <div class="container my-4">
+    <form method="get" asp-action="Index" asp-controller="Home" class="row g-3">
+        <div class="col-md-3">
+            <input type="number" step="500" name="minPrice" class="form-control" placeholder="Мин. цена" />
+        </div>
+        <div class="col-md-3">
+            <input type="number" step="500" name="maxPrice" class="form-control" placeholder="Макс. цена" />
+        </div>
+        <div class="col-md-3">
+            <button type="submit" class="btn btn-primary">Фильтровать</button>
+        </div>
+       
+    </form>
+</div>
+<form method="post" asp-action="actionResult" asp-controller="Home">
+    <div class="col-md-3">
+        <select name="sortOrder" class="form-control">
+            <option value="price_asc">По возрастанию цены</option>
+            <option value="price_desc">По убыванию цены</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Сортировать</button>
+    </div>
+</form>
+
+<form method="post" asp-action="orderByAnime" asp-controller="Home">
+    <div class="col-md-3">
+        <select name="anime" class="form-control">
+            <option value="Naruto">Naruto</option>
+            <option value="Demon Slayer">Demon Slayer</option>
+            <option value="Jujutsu Kaisen">Jujutsu Kaisen</option>
+            <option value="Sousou no Frieren">Sousou no Frieren</option>
+        </select>
+        <button type="submit" class="btn btn-primary">Сортировать</button>
+    </div>
+</form>
+
+<form method="post" asp-action="orderByCharacterName" asp-controller="Home">
+    <button type="submit">По алфавиту</button>
+</form> *@
+    <div class="album py-5 bg-body-tertiary">
+        <div class="container">
+            <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+                @foreach (var item in Model)
+                {
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <img class="card-img-top" src="@item.ImageUrl" width="400" height="400" alt="Card image cup">
+                            <div class="card-info">
+                                <p class="card-text product-name">@item.Name</p>
+                                @* <p class="card-text product-description">@item.Description</p> *@
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        @* <form method="post" asp-controller="Product_info" asp-action="Details">
+                                            <input type="hidden" name="id" value="@item.Id" />
+                                            <button type="submit" class="btn btn-sm btn-outline-dark">Перейти</button>
+                                        </form> *@
+                                        <a asp-controller="Product_info" asp-action="Details" asp-route-id="@item.Id"
+                                           class="btn btn-sm btn-outline-dark">
+                                            Перейти
+                                        </a>
+
+                                        <form method="post" asp-action="AddToCart" asp-controller="Home">
+                                            <input type="hidden" name="productId" value="@item.Id" />
+                                            <button type="submit" class="btn btn-sm btn-outline-dark ms-1">Добавить</button>
+                                        </form>
+                                    </div>
+                                    <small class="text-body-secondary product-price">@item.Price ₽</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                }
+            </div>
+            @* <div class="product-list">
+                @await Html.PartialAsync("Products_view", Model)
+            </div> *@
+        </div>
+    </div>
+</div>
+
+<footer class="footer text-muted">
+    <section class="footer-section">
+        <div class="container foot-cont">
+            <div class="footer-column">
+                <h3>Покупателям</h3>
+                <p>Способ оплаты</p>
+                <p>Доставка</p>
+            </div>
+            <div class="footer-column">
+                <h3>Мы в соцсетях</h3>
+                <p>Telegram</p>
+                <p>ВКонтакте</p>
+            </div>
+            <div class="footer-column">
+                <h3>Связаться с нами</h3>
+                <p>Telegram</p>
+                <p>WhatsApp</p>
+            </div>
+        </div>
+    </section>
+    <div class="footer-copyright">
+        2024-2025 © Интернет магазин аниме фигурок<br>
+        Все права защищены. Копирование сайта запрещено.
+    </div>
+</footer>
+
