@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AniMarket_app_test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bef71e4848f7114b3d750300d7abf3a29e1911d2")]
 [assembly: System.Reflection.AssemblyProductAttribute("AniMarket_app_test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AniMarket_app_test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

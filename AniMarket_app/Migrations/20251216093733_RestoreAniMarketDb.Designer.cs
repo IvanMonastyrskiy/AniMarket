@@ -12,15 +12,15 @@ using Npgsql.EntityFrameworkCore.PostgreSQL.Metadata;
 namespace AniMarket_app.Migrations
 {
     [DbContext(typeof(ApplicationDbContext))]
-    [Migration("20250510102117_reviews-user")]
-    partial class reviewsuser
+    [Migration("20251216093733_RestoreAniMarketDb")]
+    partial class RestoreAniMarketDb
     {
         /// <inheritdoc />
         protected override void BuildTargetModel(ModelBuilder modelBuilder)
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "9.0.4")
+                .HasAnnotation("ProductVersion", "9.0.6")
                 .HasAnnotation("Relational:MaxIdentifierLength", 63);
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
@@ -203,12 +203,9 @@ namespace AniMarket_app.Migrations
                         .HasColumnType("text")
                         .HasColumnName("text");
 
-                    b.Property<int>("UserId")
-                        .HasColumnType("integer")
-                        .HasColumnName("userId");
-
                     b.Property<int>("UsersId")
-                        .HasColumnType("integer");
+                        .HasColumnType("integer")
+                        .HasColumnName("usersId");
 
                     b.HasKey("Id");
 
@@ -217,6 +214,30 @@ namespace AniMarket_app.Migrations
                     b.HasIndex("UsersId");
 
                     b.ToTable("reviews");
+                });
+
+            modelBuilder.Entity("AniMarket_app.Models.StoreReview", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("integer")
+                        .HasColumnName("id");
+
+                    NpgsqlPropertyBuilderExtensions.UseIdentityByDefaultColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Text")
+                        .IsRequired()
+                        .HasColumnType("text")
+                        .HasColumnName("text");
+
+                    b.Property<int>("usersId")
+                        .HasColumnType("integer");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("usersId");
+
+                    b.ToTable("store_reviews");
                 });
 
             modelBuilder.Entity("AniMarket_app.Models.Users", b =>
@@ -361,6 +382,17 @@ namespace AniMarket_app.Migrations
                     b.Navigation("Users");
                 });
 
+            modelBuilder.Entity("AniMarket_app.Models.StoreReview", b =>
+                {
+                    b.HasOne("AniMarket_app.Models.Users", "Users")
+                        .WithMany("StoreReviews")
+                        .HasForeignKey("usersId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Users");
+                });
+
             modelBuilder.Entity("AniMarket_app.Models.Wishlist", b =>
                 {
                     b.HasOne("AniMarket_app.Models.Product", "Product")
@@ -402,6 +434,8 @@ namespace AniMarket_app.Migrations
                     b.Navigation("Orders");
 
                     b.Navigation("Reviews");
+
+                    b.Navigation("StoreReviews");
 
                     b.Navigation("Wishlists");
                 });

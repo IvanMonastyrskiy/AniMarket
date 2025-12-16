@@ -17,7 +17,7 @@ namespace AniMarket_app.Migrations
         {
 #pragma warning disable 612, 618
             modelBuilder
-                .HasAnnotation("ProductVersion", "9.0.4")
+                .HasAnnotation("ProductVersion", "9.0.6")
                 .HasAnnotation("Relational:MaxIdentifierLength", 63);
 
             NpgsqlModelBuilderExtensions.UseIdentityByDefaultColumns(modelBuilder);
@@ -227,12 +227,12 @@ namespace AniMarket_app.Migrations
                         .HasColumnType("text")
                         .HasColumnName("text");
 
-                    b.Property<int>("UsersId")
+                    b.Property<int>("usersId")
                         .HasColumnType("integer");
 
                     b.HasKey("Id");
 
-                    b.HasIndex("UsersId");
+                    b.HasIndex("usersId");
 
                     b.ToTable("store_reviews");
                 });
@@ -383,7 +383,7 @@ namespace AniMarket_app.Migrations
                 {
                     b.HasOne("AniMarket_app.Models.Users", "Users")
                         .WithMany("StoreReviews")
-                        .HasForeignKey("UsersId")
+                        .HasForeignKey("usersId")
                         .OnDelete(DeleteBehavior.Cascade)
                         .IsRequired();
 

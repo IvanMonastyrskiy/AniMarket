@@ -125,7 +125,6 @@ D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\AniMarket_app_test.
 D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\AniMarket_app_test.AssemblyInfoInputs.cache
 D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\AniMarket_app_test.AssemblyInfo.cs
 D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\AniMarket_app_test.csproj.CoreCompileInputs.cache
-D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\AniMarket_app_test.csproj.CopyComplete
 D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\AniMarket_app_test.dll
 D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\refint\AniMarket_app_test.dll
 D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\AniMarket_app_test.pdb
@@ -134,3 +133,6 @@ D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\ref\AniMarket_app_t
 D:\AniMarket_application\AniMarket_app_test\bin\Debug\net8.0\Castle.Core.dll
 D:\AniMarket_application\AniMarket_app_test\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.InMemory.dll
 D:\AniMarket_application\AniMarket_app_test\bin\Debug\net8.0\Moq.dll
+D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\AniMarket_app_test.sourcelink.json
+D:\AniMarket_application\AniMarket_app_test\obj\Debug\net8.0\AniMarke.993D6414.Up2Date
+D:\AniMarket_application\AniMarket_app_test\bin\Debug\net8.0\AniMarket_app.staticwebassets.endpoints.json

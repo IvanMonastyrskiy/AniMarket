@@ -1,0 +1,668 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\AniMarket_application\\AniMarket_app\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AniMarket_application\\AniMarket_app\\Migrations\\20251216093733_RestoreAniMarketDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251216093733_RestoreAniMarketDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AniMarket_application\\AniMarket_app\\Migrations\\20251216093430_RestoreAniMarketDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20251216093430_RestoreAniMarketDb.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|D:\\AniMarket_application\\AniMarket_app\\obj\\Debug\\net8.0\\AniMarket_app.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net8.0\\AniMarket_app.AssemblyInfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\login\\loginpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\login\\loginpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\bot\\animarketbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:bot\\animarketbot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\bot\\registrationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:bot\\registrationstate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\registration\\registrationpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\registration\\registrationpage.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:controllers\\registrationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:models\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\controllers\\cartofgoodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:controllers\\cartofgoodscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:controllers\\profilecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\controllers\\product_info.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:controllers\\product_info.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\profile\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\profile\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\storereview\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\storereview\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\product_info\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\product_info\\product.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\cartofgoods\\cartofgoods.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\cartofgoods\\cartofgoods.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\product_info\\editform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\product_info\\editform.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\controllers\\storereviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:controllers\\storereviewscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\models\\storereview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:models\\storereview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{87143576-3A73-437E-89E5-30D05597DBF4}|..\\AniMarket_app_test\\AniMarket_app_test.csproj|d:\\animarket_application\\animarket_app_test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\about\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\about\\about.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\paymentanddelivery\\paymentanddelivery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\paymentanddelivery\\paymentanddelivery.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\controllers\\paymentanddeliverycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:controllers\\paymentanddeliverycontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\controllers\\aboutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:controllers\\aboutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|d:\\animarket_application\\animarket_app\\models\\wishlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09BF5844-0F48-4C26-B17F-D6A3C7326EB1}|AniMarket_app.csproj|solutionrelative:models\\wishlist.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20251216093733_RestoreAniMarketDb.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Migrations\\20251216093733_RestoreAniMarketDb.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251216093733_RestoreAniMarketDb.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Migrations\\20251216093733_RestoreAniMarketDb.cs",
+              "RelativeToolTip": "Migrations\\20251216093733_RestoreAniMarketDb.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:37:33.587Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "20251216093430_RestoreAniMarketDb.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Migrations\\20251216093430_RestoreAniMarketDb.cs",
+              "RelativeDocumentMoniker": "Migrations\\20251216093430_RestoreAniMarketDb.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Migrations\\20251216093430_RestoreAniMarketDb.cs",
+              "RelativeToolTip": "Migrations\\20251216093430_RestoreAniMarketDb.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-16T09:34:31.044Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AniMarket_app.AssemblyInfo.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\obj\\Debug\\net8.0\\AniMarket_app.AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "obj\\Debug\\net8.0\\AniMarket_app.AssemblyInfo.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\obj\\Debug\\net8.0\\AniMarket_app.AssemblyInfo.cs",
+              "RelativeToolTip": "obj\\Debug\\net8.0\\AniMarket_app.AssemblyInfo.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAqwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-24T07:12:02.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "EditForm.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\Product_info\\EditForm.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product_info\\EditForm.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\Product_info\\EditForm.cshtml",
+              "RelativeToolTip": "Views\\Product_info\\EditForm.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABIAAAAtAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-22T15:37:02.177Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app_test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "..\\AniMarket_app_test\\UnitTest1.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app_test\\UnitTest1.cs",
+              "RelativeToolTip": "..\\AniMarket_app_test\\UnitTest1.cs",
+              "ViewState": "AQIAAIYAAAAAAAAAAAAQwJAAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-17T18:05:19.882Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFMAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T14:57:10.518Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "Views\\Home\\Index.cshtml",
+              "ViewState": "AQIAAFcAAAAAAAAAAAAAAGkAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-28T14:56:33.05Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "PaymentAndDelivery.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\PaymentAndDelivery\\PaymentAndDelivery.cshtml",
+              "RelativeDocumentMoniker": "Views\\PaymentAndDelivery\\PaymentAndDelivery.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\PaymentAndDelivery\\PaymentAndDelivery.cshtml",
+              "RelativeToolTip": "Views\\PaymentAndDelivery\\PaymentAndDelivery.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAABlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-11T10:45:33.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PaymentAndDeliveryController.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\PaymentAndDeliveryController.cs",
+              "RelativeDocumentMoniker": "Controllers\\PaymentAndDeliveryController.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\PaymentAndDeliveryController.cs",
+              "RelativeToolTip": "Controllers\\PaymentAndDeliveryController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T10:45:08.887Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "About.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\About\\About.cshtml",
+              "RelativeDocumentMoniker": "Views\\About\\About.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\About\\About.cshtml",
+              "RelativeToolTip": "Views\\About\\About.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAMAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-11T10:43:34.034Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AboutController.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\AboutController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AboutController.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\AboutController.cs",
+              "RelativeToolTip": "Controllers\\AboutController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAYAAAAfAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T10:42:21.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\StoreReview\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\StoreReview\\Index.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\StoreReview\\Index.cshtml",
+              "RelativeToolTip": "Views\\StoreReview\\Index.cshtml",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAoAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-11T10:13:37.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "StoreReviewsController.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\StoreReviewsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\StoreReviewsController.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\StoreReviewsController.cs",
+              "RelativeToolTip": "Controllers\\StoreReviewsController.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAAoAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T10:10:03.183Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "StoreReview.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Models\\StoreReview.cs",
+              "RelativeDocumentMoniker": "Models\\StoreReview.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Models\\StoreReview.cs",
+              "RelativeToolTip": "Models\\StoreReview.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-11T10:11:16.655Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Review.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Models\\Review.cs",
+              "RelativeDocumentMoniker": "Models\\Review.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Models\\Review.cs",
+              "RelativeToolTip": "Models\\Review.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T09:37:41.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Category.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Models\\Category.cs",
+              "RelativeDocumentMoniker": "Models\\Category.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Models\\Category.cs",
+              "RelativeToolTip": "Models\\Category.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAsAAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T09:03:59.643Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CartOfGoods.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\CartOfGoods\\CartOfGoods.cshtml",
+              "RelativeDocumentMoniker": "Views\\CartOfGoods\\CartOfGoods.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\CartOfGoods\\CartOfGoods.cshtml",
+              "RelativeToolTip": "Views\\CartOfGoods\\CartOfGoods.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACYAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-30T19:56:27.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CartOfGoodsController.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\CartOfGoodsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CartOfGoodsController.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\CartOfGoodsController.cs",
+              "RelativeToolTip": "Controllers\\CartOfGoodsController.cs",
+              "ViewState": "AQIAABYAAAAAAAAAAAAuwEMAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T19:55:31.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\Profile\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Profile\\Profile.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\Profile\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Profile\\Profile.cshtml",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAOAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-29T16:28:11.462Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProfileController.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\ProfileController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProfileController.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\ProfileController.cs",
+              "RelativeToolTip": "Controllers\\ProfileController.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-29T16:27:47.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoginPage.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\Login\\LoginPage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Login\\LoginPage.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\Login\\LoginPage.cshtml",
+              "RelativeToolTip": "Views\\Login\\LoginPage.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-28T12:24:17.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAYwDIAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T12:23:44.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegistrationState.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Bot\\RegistrationState.cs",
+              "RelativeDocumentMoniker": "Bot\\RegistrationState.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Bot\\RegistrationState.cs",
+              "RelativeToolTip": "Bot\\RegistrationState.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T11:38:33.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AniMarketBot.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Bot\\AniMarketBot.cs",
+              "RelativeDocumentMoniker": "Bot\\AniMarketBot.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Bot\\AniMarketBot.cs",
+              "RelativeToolTip": "Bot\\AniMarketBot.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAAkwGAAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T11:36:07.294Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "RegistrationPage.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\Registration\\RegistrationPage.cshtml",
+              "RelativeDocumentMoniker": "Views\\Registration\\RegistrationPage.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\Registration\\RegistrationPage.cshtml",
+              "RelativeToolTip": "Views\\Registration\\RegistrationPage.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-28T10:45:16.969Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegistrationController.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\RegistrationController.cs",
+              "RelativeDocumentMoniker": "Controllers\\RegistrationController.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\RegistrationController.cs",
+              "RelativeToolTip": "Controllers\\RegistrationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T10:00:35.75Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAgAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T09:12:20.868Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Wishlist.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Models\\Wishlist.cs",
+              "RelativeDocumentMoniker": "Models\\Wishlist.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Models\\Wishlist.cs",
+              "RelativeToolTip": "Models\\Wishlist.cs",
+              "ViewState": "AQIAAAgAAAAAAAAAAAApwBYAAAAnAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T09:06:50.026Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Models\\OrderItem.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Models\\OrderItem.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T09:06:28.063Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Order.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAUAAAAVAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T09:06:07.764Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T09:05:46.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "Models\\Product.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Models\\Product.cs",
+              "RelativeToolTip": "Models\\Product.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAADwvxoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T09:05:26.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAgwAoAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-04-28T09:03:17.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-28T09:14:12.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "Models\\CartItem.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Models\\CartItem.cs",
+              "RelativeToolTip": "Models\\CartItem.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAWAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-30T20:38:36.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AQIAAFEAAAAAAAAAAAAAAFQAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-04-28T11:19:58.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Product_info.cs",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\Product_info.cs",
+              "RelativeDocumentMoniker": "Controllers\\Product_info.cs",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Controllers\\Product_info.cs",
+              "RelativeToolTip": "Controllers\\Product_info.cs",
+              "ViewState": "AQIAAH4AAAAAAAAAAAAAwKUAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-10T09:21:47.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Product.cshtml",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\Views\\Product_info\\Product.cshtml",
+              "RelativeDocumentMoniker": "Views\\Product_info\\Product.cshtml",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\Views\\Product_info\\Product.cshtml",
+              "RelativeToolTip": "Views\\Product_info\\Product.cshtml",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAAACEAAAALAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-05-10T09:23:08.711Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "site.css",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AQIAAFsAAAAAAAAAAAAcwGYAAAAhAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-04-28T11:15:28.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "site.js",
+              "DocumentMoniker": "D:\\AniMarket_application\\AniMarket_app\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "wwwroot\\js\\site.js",
+              "ToolTip": "D:\\AniMarket_application\\AniMarket_app\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "wwwroot\\js\\site.js",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAuwAoAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-05-03T16:38:13.796Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
